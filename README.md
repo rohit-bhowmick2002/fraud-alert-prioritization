@@ -1190,10 +1190,10 @@ The results were not weakened or manipulated to meet a cosmetic target.
 
 The verified model produces:
 
-- **92.13% balanced accuracy**, within the requested 88–94% range;
-- **99.63% standard accuracy**, below 100%;
-- **84.62% fraud recall** at 0.5% investigation capacity;
-- **77.99% fraudulent-value capture**.
+- **92.13% balanced accuracy**
+- **99.63% standard accuracy**
+- **84.62% fraud recall** 
+- **77.99% fraudulent-value capture**
 
 Small floating-point differences may occur across operating systems or dependency versions. The data checksum, random seed, selection logic and evaluation boundaries remain fixed.
 
